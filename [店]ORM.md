@@ -17,3 +17,4 @@
 |url|url|String|varchar(400)|否||
 |店铺状态|status|Integer|int(2)|否||
 |类型|sortTypeId|Integer|int(3)|否|店铺属于哪家外面网址 比如美团，百度等|
+
