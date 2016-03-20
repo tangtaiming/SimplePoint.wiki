@@ -19,4 +19,5 @@
 |店铺状态|status|Integer|int(2)|否||
 |类型|sortTypeId|Integer|int(3)|否|店铺属于哪家外面网址 比如美团，百度等|
 |导入时间|startDate|String|varchar(15)|否||
+|学校|schoolId|Integer|int(8)|否||
 
