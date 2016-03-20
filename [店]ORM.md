@@ -6,6 +6,7 @@
 |店名|name|String|varchar(110)|否||
 |评分|reviewScores|Double|double(4,2)|否||
 |销售量(月)|salesQuantity|Integer|int(8)|否||
+|销售量(总)|salesAllQuantity|Integer|int(8)|否||
 |起送价格|sendThePrice|Integer|int(3)|否||
 |配送费用|distributionCost|Integer|int(3)|否||
 |送餐时间|shopHours|String|varchar(3)|否||
