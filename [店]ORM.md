@@ -20,7 +20,7 @@
 |类型|sortTypeId|Integer|int(3)|否|店铺属于哪家外面网址 比如美团，百度等|
 |导入时间|startDate|String|varchar(15)|否||
 |学校|schoolId|Integer|int(8)|否||
-|创建人|userId|Integer|int(8)|否||
+|创建人|createId|Integer|int(8)|否|创建这条记录的用户|
 |首单优惠|firstOrder|String|varchar(250)|是||
 |减免|minusExempt|String|varchar(250)|是||
 |达到就送|give|String|varchar(250)|是||
