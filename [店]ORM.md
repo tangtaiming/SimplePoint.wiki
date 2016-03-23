@@ -10,7 +10,7 @@
 |起送价格|sendThePrice|Integer|int(3)|否||
 |配送费用|distributionCost|Integer|int(3)|否||
 |送餐时间|shopHours|String|varchar(3)|否||
-|送餐及时率|shoprReach|Integer|int(3)|否||
+|送餐及时率|shopReach|Integer|int(3)|否||
 |收藏数量|collectQuantity|Integer|int(8)|否||
 |营业时间|businessDate|String|varchar(45)|否||
 |地址|address|String|varchar(400)|否||
@@ -20,4 +20,7 @@
 |类型|sortTypeId|Integer|int(3)|否|店铺属于哪家外面网址 比如美团，百度等|
 |导入时间|startDate|String|varchar(15)|否||
 |学校|schoolId|Integer|int(8)|否||
-
+|创建人|userId|Integer|int(8)|否||
+|首单优惠|firstOrder|String|varchar(250)|是||
+|减免|minusExempt|String|varchar(250)|是||
+|达到就送|give|String|varchar(250)|是||
