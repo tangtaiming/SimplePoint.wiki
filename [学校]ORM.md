@@ -5,4 +5,4 @@
 |学校名称|name|String|varchar(100)|否||
 |学校代码|code|Integer|int(7)|否||
 |创建人|creatdId|Integer|int(15)|否||
-|创建时间|creatdDate|String|varchar(100)|否||
+|创建时间|creatdDate|String|varchar(45)|否||
