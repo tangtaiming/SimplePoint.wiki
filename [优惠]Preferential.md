@@ -3,5 +3,6 @@
 |------|-------|-------|-------|---|---|
 |ID|ID|Integer|int(15)|否|主键|
 |名称|name|String|varchar(200)|否||
+|请求地址|url|String|varchar(200)|否||
 |创建人|creatdId|Integer|int(15)|否||
 |创建时间|creatdDate|String|varchar(45)|否||
